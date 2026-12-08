@@ -19,14 +19,13 @@ Allow: /
 Disallow: /v11.html
 Disallow: /v14/
 
-# AI model-training crawlers: currently allowed, pending founder decision.
+# AI model-training crawlers: blocked (founder decision). AI search and
+# user-requested retrieval above stay allowed so assistants can read and cite the site.
 User-agent: GPTBot
 User-agent: ClaudeBot
 User-agent: Google-Extended
 User-agent: Applebot-Extended
 User-agent: CCBot
-Allow: /
-Disallow: /v11.html
-Disallow: /v14/
+Disallow: /
 
 Sitemap: https://traibox.com/sitemap.xml
