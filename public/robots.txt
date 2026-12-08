@@ -1,8 +1,6 @@
 # Public marketing content is open to search engines and AI search / user-requested retrieval.
 User-agent: *
 Allow: /
-Disallow: /v11.html
-Disallow: /v14/
 
 # AI search and user-initiated retrieval (explicitly allowed)
 User-agent: Googlebot
@@ -16,8 +14,6 @@ User-agent: Claude-User
 User-agent: PerplexityBot
 User-agent: Perplexity-User
 Allow: /
-Disallow: /v11.html
-Disallow: /v14/
 
 # AI model-training crawlers: blocked (founder decision). AI search and
 # user-requested retrieval above stay allowed so assistants can read and cite the site.
