@@ -1,0 +1,11 @@
+{
+  "redirects": [
+    { "source": "/:path*", "has": [{ "type": "host", "value": "www.traibox.com" }], "destination": "https://traibox.com/:path*", "permanent": true }
+  ],
+  "headers": [
+    { "source": "/v11.html", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] },
+    { "source": "/v14/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] },
+    { "source": "/sitemap.xml", "headers": [{ "key": "Content-Type", "value": "application/xml; charset=utf-8" }] },
+    { "source": "/llms.txt", "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }] }
+  ]
+}

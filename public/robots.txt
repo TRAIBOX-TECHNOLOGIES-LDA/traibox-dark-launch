@@ -1,14 +1,32 @@
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: Twitterbot
-Allow: /
-
-User-agent: facebookexternalhit
-Allow: /
-
+# Public marketing content is open to search engines and AI search / user-requested retrieval.
 User-agent: *
 Allow: /
+Disallow: /v11.html
+Disallow: /v14/
+
+# AI search and user-initiated retrieval (explicitly allowed)
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: DuckDuckBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+Disallow: /v11.html
+Disallow: /v14/
+
+# AI model-training crawlers: currently allowed, pending founder decision.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+Allow: /
+Disallow: /v11.html
+Disallow: /v14/
+
+Sitemap: https://traibox.com/sitemap.xml

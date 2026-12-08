@@ -1,0 +1,15 @@
+# TRAIBOX
+
+> TRAIBOX (Trade Intelligence Box) is an agentic trade engine that helps businesses buying and selling goods and services understand transactions, identify requirements, coordinate execution and build on previous deals, with their teams in control. Slogan: Make trade flow. Everywhere.
+
+- Category: Agentic Trade
+- Product: Agentic trade engine for B2B transaction readiness and execution
+- Core capabilities: transaction intelligence, readiness, orchestration, network coordination, finance coordination, compliance and reusable trade knowledge
+- Governance: your team sets permissions and keeps human control over consequential actions
+- Not a bank, lender or broker; works with supported systems (such as ERPs) and financial providers
+- Location: Lisbon, Portugal
+- Status: private beta in preparation, planned for January 2027
+
+## Pages
+
+- [Home](https://traibox.com/): Overview, Trade/Flow/Grow method, platform, architecture, integrations, trust, FAQ and early access.
